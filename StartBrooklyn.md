@@ -24,4 +24,5 @@ Configure
 
 
 Further
-- http://www.activestate.com/blog/2015/05/using-apache-brooklyn-stackato
+- AWS: http://www.activestate.com/blog/2015/05/using-apache-brooklyn-stackato
+- Openstack: https://www.mail-archive.com/dev@brooklyn.incubator.apache.org/msg04320.html
