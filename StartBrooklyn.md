@@ -12,9 +12,16 @@ Installation & launch
 ``` bash
 $ tar xvzf brooklyn-dist-0.8.0-incubating-dist.tar.gz
 $ cd brooklyn-dist-0.8.0-incubating/
+$ mkdir ~/.brooklyn 
+$ vi ~/.brooklyn/brooklyn.properties // use sample: https://brooklyn.apache.org/v/latest/start/brooklyn.properties
 $ bin/brooklyn launch
 ```
 
 Configure
 - Access web: http://localhost:8081
 - yml config for creating application: https://brooklyn.apache.org/v/latest/start/brooklyn.properties
+
+
+
+Further
+- http://www.activestate.com/blog/2015/05/using-apache-brooklyn-stackato
