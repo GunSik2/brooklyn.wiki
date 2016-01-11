@@ -10,19 +10,22 @@ Download Direct Link
 
 Installation & launch
 ``` bash
+$ sudo apt-get install default-jre
 $ tar xvzf brooklyn-dist-0.8.0-incubating-dist.tar.gz
 $ cd brooklyn-dist-0.8.0-incubating/
-$ mkdir ~/.brooklyn 
-$ vi ~/.brooklyn/brooklyn.properties // use sample: https://brooklyn.apache.org/v/latest/start/brooklyn.properties
 $ bin/brooklyn launch
 ```
 
+
 Configure
 - Access web: http://localhost:8081
-- yml config for creating application: https://brooklyn.apache.org/v/latest/start/brooklyn.properties
-
+- custom config example: https://brooklyn.apache.org/v/latest/start/brooklyn.properties
+```
+$ vi ~/.brooklyn/brooklyn.properties // use the sample config
+```
 
 
 Further
+- Operation UserGuide : https://brooklyn.apache.org/v/latest/ops/index.html
 - AWS: http://www.activestate.com/blog/2015/05/using-apache-brooklyn-stackato
 - Openstack: https://www.mail-archive.com/dev@brooklyn.incubator.apache.org/msg04320.html
